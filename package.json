@@ -1,0 +1,13 @@
+{
+  "name": "apex-treinos",
+  "version": "2.5.0",
+  "description": "Apex Treinos — Musculação & Hyrox com SQLite, PWA e Mapa Holográfico",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.3.0",
+    "express": "^4.19.2"
+  }
+}
